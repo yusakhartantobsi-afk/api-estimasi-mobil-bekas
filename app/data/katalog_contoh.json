@@ -1,0 +1,152 @@
+{
+  "_peringatan": "KATALOG CONTOH UNTUK PENGEMBANGAN/DEMO. Harga ILUSTRATIF (perkiraan kasar OTR Jakarta), BUKAN data pasar. TODO[DATA-PASAR-NYATA]: ganti dengan data APM/transaksi riil.",
+  "merek": {
+    "Mitsubishi": {
+      "model": {
+        "Xpander": {
+          "tahun_mulai": 2017, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "GLS": {"tahun_mulai": 2017, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 270000000},
+            "Exceed": {"tahun_mulai": 2017, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 285000000},
+            "Ultimate": {"tahun_mulai": 2017, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 320000000}
+          }
+        },
+        "Xpander Cross": {
+          "tahun_mulai": 2019, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "Cross": {"tahun_mulai": 2019, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 335000000},
+            "Cross HEV": {"tahun_mulai": 2025, "tahun_akhir": 2026, "jenis_mesin": ["Hybrid"], "transmisi": ["Otomatis"], "harga_baru_otr": 425000000}
+          }
+        },
+        "Pajero Sport": {
+          "tahun_mulai": 2009, "tahun_akhir": 2026, "segmen": "suv",
+          "tipe": {
+            "Exceed 4x2": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 565000000},
+            "Dakar 4x2": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Otomatis"], "harga_baru_otr": 650000000},
+            "Dakar Ultimate 4x4": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Otomatis"], "harga_baru_otr": 765000000}
+          }
+        },
+        "Xforce": {
+          "tahun_mulai": 2023, "tahun_akhir": 2026, "segmen": "suv",
+          "tipe": {
+            "Exceed": {"tahun_mulai": 2023, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 390000000},
+            "Ultimate": {"tahun_mulai": 2023, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 420000000}
+          }
+        },
+        "Triton": {
+          "tahun_mulai": 2006, "tahun_akhir": 2026, "segmen": "pickup",
+          "tipe": {
+            "GLX 4x4 Double Cab": {"tahun_mulai": 2015, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Manual"], "harga_baru_otr": 470000000},
+            "Ultimate 4x4 Double Cab": {"tahun_mulai": 2019, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Otomatis"], "harga_baru_otr": 560000000}
+          }
+        }
+      }
+    },
+    "Toyota": {
+      "model": {
+        "Avanza": {
+          "tahun_mulai": 2004, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "1.3 E": {"tahun_mulai": 2012, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 250000000},
+            "1.5 G": {"tahun_mulai": 2015, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 285000000}
+          }
+        },
+        "Kijang Innova": {
+          "tahun_mulai": 2004, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "2.0 G Bensin": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 400000000},
+            "2.4 V Diesel": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 485000000}
+          }
+        },
+        "Kijang Innova Zenix": {
+          "tahun_mulai": 2022, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "2.0 G": {"tahun_mulai": 2022, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 430000000},
+            "2.0 Q HV": {"tahun_mulai": 2022, "tahun_akhir": 2026, "jenis_mesin": ["Hybrid"], "transmisi": ["Otomatis"], "harga_baru_otr": 615000000}
+          }
+        },
+        "Fortuner": {
+          "tahun_mulai": 2005, "tahun_akhir": 2026, "segmen": "suv",
+          "tipe": {
+            "2.4 G 4x2": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 565000000},
+            "2.8 VRZ 4x2": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Diesel"], "transmisi": ["Otomatis"], "harga_baru_otr": 650000000}
+          }
+        },
+        "Agya": {
+          "tahun_mulai": 2013, "tahun_akhir": 2026, "segmen": "lcgc",
+          "tipe": {
+            "1.2 G": {"tahun_mulai": 2017, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 190000000}
+          }
+        }
+      }
+    },
+    "Honda": {
+      "model": {
+        "Brio": {
+          "tahun_mulai": 2012, "tahun_akhir": 2026, "segmen": "hatchback",
+          "tipe": {
+            "Satya E": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 185000000},
+            "RS": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 245000000}
+          }
+        },
+        "HR-V": {
+          "tahun_mulai": 2014, "tahun_akhir": 2026, "segmen": "suv",
+          "tipe": {
+            "1.5 E": {"tahun_mulai": 2014, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 385000000},
+            "1.5 RS Turbo": {"tahun_mulai": 2022, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 530000000}
+          }
+        },
+        "CR-V": {
+          "tahun_mulai": 2003, "tahun_akhir": 2026, "segmen": "suv",
+          "tipe": {
+            "1.5 Turbo": {"tahun_mulai": 2017, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 600000000},
+            "2.0 e:HEV RS": {"tahun_mulai": 2023, "tahun_akhir": 2026, "jenis_mesin": ["Hybrid"], "transmisi": ["Otomatis"], "harga_baru_otr": 800000000}
+          }
+        }
+      }
+    },
+    "Daihatsu": {
+      "model": {
+        "Xenia": {
+          "tahun_mulai": 2004, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "1.3 R": {"tahun_mulai": 2015, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 245000000}
+          }
+        },
+        "Sigra": {
+          "tahun_mulai": 2016, "tahun_akhir": 2026, "segmen": "lcgc",
+          "tipe": {
+            "1.2 R": {"tahun_mulai": 2016, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 170000000}
+          }
+        }
+      }
+    },
+    "Suzuki": {
+      "model": {
+        "Ertiga": {
+          "tahun_mulai": 2012, "tahun_akhir": 2026, "segmen": "mpv",
+          "tipe": {
+            "GX": {"tahun_mulai": 2018, "tahun_akhir": 2022, "jenis_mesin": ["Bensin"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 260000000},
+            "Hybrid GX": {"tahun_mulai": 2022, "tahun_akhir": 2026, "jenis_mesin": ["Hybrid"], "transmisi": ["Manual", "Otomatis"], "harga_baru_otr": 275000000}
+          }
+        }
+      }
+    },
+    "Hyundai": {
+      "model": {
+        "Creta": {
+          "tahun_mulai": 2022, "tahun_akhir": 2026, "segmen": "suv",
+          "tipe": {
+            "Prime": {"tahun_mulai": 2022, "tahun_akhir": 2026, "jenis_mesin": ["Bensin"], "transmisi": ["Otomatis"], "harga_baru_otr": 395000000}
+          }
+        },
+        "Ioniq 5": {
+          "tahun_mulai": 2022, "tahun_akhir": 2026, "segmen": "listrik",
+          "tipe": {
+            "Signature Long Range": {"tahun_mulai": 2022, "tahun_akhir": 2026, "jenis_mesin": ["Listrik"], "transmisi": ["Otomatis"], "harga_baru_otr": 830000000}
+          }
+        }
+      }
+    }
+  }
+}
