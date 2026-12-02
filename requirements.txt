@@ -1,0 +1,9 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3
+pydantic-settings>=2.4
+openai>=1.50
+httpx>=0.27
+# --- tes ---
+pytest>=8.0
+anyio>=4.0
