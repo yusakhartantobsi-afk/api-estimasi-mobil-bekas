@@ -1,0 +1,20 @@
+# Render Blueprint — deploy uji coba API Estimasi Harga Mobil Bekas
+services:
+  - type: web
+    name: api-estimasi-mobil-bekas
+    runtime: python
+    plan: free                      # cukup untuk uji coba; instance tidur setelah idle
+    region: singapore               # terdekat ke Indonesia
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /kesehatan
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: PENYEDIA_LLM
+        value: otomatis             # tanpa kunci -> katalog statis; isi kunci -> OpenAI
+      - key: OPENAI_API_KEY
+        sync: false                 # diisi manual di Dashboard (rahasia, tidak di-commit)
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
